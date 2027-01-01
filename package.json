@@ -1,0 +1,14 @@
+{
+  "name": "missen-black-taino",
+  "version": "5.0.0",
+  "description": "Missen Black Taino Advanced WhatsApp Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "*",
+    "pino": "*",
+    "qrcode-terminal": "*"
+  }
+}
